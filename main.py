@@ -43,8 +43,8 @@ while True:
     elif Choice==3:
         total=0
         for eachexpense in expenselist:
-            total=total+eachexpense["amount"]
-            print("Total Spend:",total)
+            total= total+ eachexpense["amount"]
+        print("Total Spend:",total)
 
     elif Choice==4:
         print("Thanks for using expense tracker. Save More,Spend less!")
